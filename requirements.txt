@@ -1,0 +1,25 @@
+# Cayman Exclusive Charters — Booking Assistant
+# Python 3.11+
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Data validation
+pydantic[email]==2.10.4
+
+# Google API clients
+google-api-python-client==2.157.0
+google-auth==2.37.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+
+# Date / time parsing helpers
+python-dateutil==2.9.0.post0
+
+# HTTP client (used internally by google-api-python-client)
+httplib2==0.22.0
+requests==2.32.3
+
+# Environment variable loading for local dev
+python-dotenv==1.0.1
